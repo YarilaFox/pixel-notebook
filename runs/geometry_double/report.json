@@ -1,0 +1,449 @@
+{
+  "train": 63756,
+  "test": 16008,
+  "steps": 1200,
+  "batch": 128,
+  "seeds": [
+    123,
+    456,
+    789
+  ],
+  "baseline": {
+    "direct": {
+      "correct": 97.551,
+      "pair": 95.102,
+      "by_distance": [
+        93.628,
+        99.288,
+        99.738
+      ]
+    },
+    "hidden": {
+      "correct": 88.081,
+      "pair": 76.162,
+      "by_distance": [
+        74.625,
+        91.642,
+        97.976
+      ],
+      "pixels": 98.276,
+      "entire_line": 75.862,
+      "mae_cells": 0.017241379246115685
+    },
+    "list": {
+      "correct": 89.268,
+      "pair": 78.536,
+      "by_distance": [
+        76.012,
+        92.916,
+        98.876
+      ],
+      "pixels": 98.759,
+      "entire_line": 77.586,
+      "mae_cells": 0.012413792312145233,
+      "foreign": 52.624,
+      "foreign_flip": 48.088,
+      "empty": 50.0,
+      "empty_flip": 43.616
+    },
+    "drawing": {
+      "correct": 87.656,
+      "pair": 75.312,
+      "by_distance": [
+        75.375,
+        91.154,
+        96.439
+      ],
+      "pixels": 98.621,
+      "entire_line": 77.586,
+      "mae_cells": 0.013793102465569973,
+      "foreign": 51.424,
+      "foreign_flip": 50.2,
+      "empty": 53.023,
+      "empty_flip": 50.825
+    }
+  },
+  "runs": {
+    "direct": [
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "near": {
+          "correct": 99.4,
+          "pair": 98.801,
+          "by_distance": [
+            98.426,
+            99.85,
+            99.925
+          ]
+        },
+        "overall": 99.7
+      },
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "near": {
+          "correct": 99.375,
+          "pair": 98.751,
+          "by_distance": [
+            98.238,
+            99.888,
+            100.0
+          ]
+        },
+        "overall": 99.6875
+      },
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "near": {
+          "correct": 98.963,
+          "pair": 97.926,
+          "by_distance": [
+            97.339,
+            99.625,
+            99.925
+          ]
+        },
+        "overall": 99.4815
+      }
+    ],
+    "hidden": [
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 98.897,
+          "entire_line": 79.31,
+          "mae_cells": 0.011034482158720493
+        },
+        "near": {
+          "correct": 99.263,
+          "pair": 98.526,
+          "by_distance": [
+            97.901,
+            99.888,
+            100.0
+          ],
+          "pixels": 98.897,
+          "entire_line": 79.31,
+          "mae_cells": 0.011034482158720493
+        },
+        "overall": 99.6315
+      },
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 98.345,
+          "entire_line": 68.966,
+          "mae_cells": 0.016551723703742027
+        },
+        "near": {
+          "correct": 99.2,
+          "pair": 98.401,
+          "by_distance": [
+            97.639,
+            99.963,
+            100.0
+          ],
+          "pixels": 98.345,
+          "entire_line": 68.966,
+          "mae_cells": 0.016551723703742027
+        },
+        "overall": 99.6
+      },
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 98.69,
+          "entire_line": 77.586,
+          "mae_cells": 0.01310344785451889
+        },
+        "near": {
+          "correct": 98.863,
+          "pair": 97.726,
+          "by_distance": [
+            96.889,
+            99.738,
+            99.963
+          ],
+          "pixels": 98.69,
+          "entire_line": 77.586,
+          "mae_cells": 0.01310344785451889
+        },
+        "overall": 99.4315
+      }
+    ],
+    "list": [
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 98.138,
+          "entire_line": 72.414,
+          "mae_cells": 0.01862068846821785,
+          "foreign": 70.14,
+          "foreign_flip": 29.86,
+          "empty": 54.148,
+          "empty_flip": 45.852
+        },
+        "near": {
+          "correct": 96.214,
+          "pair": 92.429,
+          "by_distance": [
+            89.58,
+            99.063,
+            100.0
+          ],
+          "pixels": 98.138,
+          "entire_line": 72.414,
+          "mae_cells": 0.01862068846821785,
+          "foreign": 53.461,
+          "foreign_flip": 46.502,
+          "empty": 50.0,
+          "empty_flip": 49.163
+        },
+        "overall": 98.107
+      },
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 97.586,
+          "entire_line": 55.172,
+          "mae_cells": 0.02413792908191681,
+          "foreign": 70.04,
+          "foreign_flip": 29.96,
+          "empty": 50.075,
+          "empty_flip": 49.925
+        },
+        "near": {
+          "correct": 96.139,
+          "pair": 92.279,
+          "by_distance": [
+            89.093,
+            99.363,
+            99.963
+          ],
+          "pixels": 97.586,
+          "entire_line": 55.172,
+          "mae_cells": 0.02413792908191681,
+          "foreign": 53.411,
+          "foreign_flip": 47.276,
+          "empty": 50.0,
+          "empty_flip": 51.937
+        },
+        "overall": 98.0695
+      },
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 98.276,
+          "entire_line": 74.138,
+          "mae_cells": 0.017241379246115685,
+          "foreign": 69.578,
+          "foreign_flip": 30.422,
+          "empty": 50.862,
+          "empty_flip": 49.138
+        },
+        "near": {
+          "correct": 96.477,
+          "pair": 92.954,
+          "by_distance": [
+            90.217,
+            99.25,
+            99.963
+          ],
+          "pixels": 98.276,
+          "entire_line": 74.138,
+          "mae_cells": 0.017241379246115685,
+          "foreign": 53.261,
+          "foreign_flip": 46.389,
+          "empty": 50.0,
+          "empty_flip": 51.324
+        },
+        "overall": 98.2385
+      }
+    ],
+    "drawing": [
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 98.759,
+          "entire_line": 82.759,
+          "mae_cells": 0.012413792312145233,
+          "foreign": 55.772,
+          "foreign_flip": 44.228,
+          "empty": 57.746,
+          "empty_flip": 42.254
+        },
+        "near": {
+          "correct": 97.064,
+          "pair": 94.128,
+          "by_distance": [
+            92.241,
+            98.951,
+            100.0
+          ],
+          "pixels": 98.759,
+          "entire_line": 82.759,
+          "mae_cells": 0.012413792312145233,
+          "foreign": 51.112,
+          "foreign_flip": 48.276,
+          "empty": 51.537,
+          "empty_flip": 48.526
+        },
+        "overall": 98.532
+      },
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 98.345,
+          "entire_line": 74.138,
+          "mae_cells": 0.016551723703742027,
+          "foreign": 54.16,
+          "foreign_flip": 45.84,
+          "empty": 50.0,
+          "empty_flip": 50.0
+        },
+        "near": {
+          "correct": 96.752,
+          "pair": 93.503,
+          "by_distance": [
+            91.454,
+            98.876,
+            99.925
+          ],
+          "pixels": 98.345,
+          "entire_line": 74.138,
+          "mae_cells": 0.016551723703742027,
+          "foreign": 52.186,
+          "foreign_flip": 48.388,
+          "empty": 50.0,
+          "empty_flip": 51.0
+        },
+        "overall": 98.376
+      },
+      {
+        "original": {
+          "correct": 100.0,
+          "pair": 100.0,
+          "by_distance": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "pixels": 98.414,
+          "entire_line": 79.31,
+          "mae_cells": 0.01586206816136837,
+          "foreign": 54.51,
+          "foreign_flip": 45.49,
+          "empty": 50.0,
+          "empty_flip": 50.0
+        },
+        "near": {
+          "correct": 97.201,
+          "pair": 94.403,
+          "by_distance": [
+            92.691,
+            98.913,
+            100.0
+          ],
+          "pixels": 98.414,
+          "entire_line": 79.31,
+          "mae_cells": 0.01586206816136837,
+          "foreign": 51.949,
+          "foreign_flip": 48.101,
+          "empty": 50.0,
+          "empty_flip": 50.25
+        },
+        "overall": 98.6005
+      }
+    ]
+  },
+  "seconds": 141.31,
+  "mean": {
+    "direct": {
+      "original": 100.0,
+      "near": 99.246
+    },
+    "hidden": {
+      "original": 100.0,
+      "near": 99.109
+    },
+    "list": {
+      "original": 100.0,
+      "near": 96.277
+    },
+    "drawing": {
+      "original": 100.0,
+      "near": 97.006
+    }
+  }
+}

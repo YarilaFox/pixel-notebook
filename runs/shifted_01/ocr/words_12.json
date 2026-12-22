@@ -1,0 +1,1922 @@
+[
+  {
+    "i": 0,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 307,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 66,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 211,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 28,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 167,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 58,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 76,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "дом"
+  },
+  {
+    "i": 171,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 14,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 197,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "солнце"
+  },
+  {
+    "i": 185,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 188,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 109,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 63,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 41,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 177,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 203,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 192,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 210,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 61,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 100,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 278,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 79,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 20,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 101,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 144,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 237,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 262,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 108,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 152,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 77,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "солнце"
+  },
+  {
+    "i": 173,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 172,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 248,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 253,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 176,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 220,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 283,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 191,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 134,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 290,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 55,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 163,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 247,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 130,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 49,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 198,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 151,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 259,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 256,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 175,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 115,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 195,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 297,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 318,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 140,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 33,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 260,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 57,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 280,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 125,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 165,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 217,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 38,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 71,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 182,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 282,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 319,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 126,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 226,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 305,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 90,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 35,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 5,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 21,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 301,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 223,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 7,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 74,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 34,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 296,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 98,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 32,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 246,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 239,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 54,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 300,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 208,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 102,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 186,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 179,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 117,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 169,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 156,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 207,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 22,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 272,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 241,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 194,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 135,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 69,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 155,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 93,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 99,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 274,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 75,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 82,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 288,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 292,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 212,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 12,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 146,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "дом"
+  },
+  {
+    "i": 261,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 148,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 1,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 312,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 293,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 311,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 204,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 181,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 302,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 123,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 266,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 2,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 281,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 193,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 257,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "солнце"
+  },
+  {
+    "i": 298,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 196,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 306,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 103,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 317,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 132,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 277,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 299,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 4,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 43,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 228,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 10,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 279,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 45,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 258,
+    "text": "яблоко",
+    "confidence": 87,
+    "expected": "яблоко"
+  },
+  {
+    "i": 26,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "дом"
+  },
+  {
+    "i": 225,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 62,
+    "text": "машина",
+    "confidence": 95,
+    "expected": "солнце"
+  },
+  {
+    "i": 114,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 229,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 92,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 157,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 166,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 46,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 242,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 107,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 222,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "солнце"
+  },
+  {
+    "i": 70,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 224,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 255,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 164,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "машина"
+  },
+  {
+    "i": 209,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 8,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 56,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 205,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 183,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 150,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 304,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 315,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 276,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 104,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 187,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 80,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 254,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 65,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 158,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 36,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 219,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 234,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 87,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 154,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 245,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 313,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 96,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 88,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 119,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 9,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 111,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 168,
+    "text": "яблоко",
+    "confidence": 89,
+    "expected": "яблоко"
+  },
+  {
+    "i": 6,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 267,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 40,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 295,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 81,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 64,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 89,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 271,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 232,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 78,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 231,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 250,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 19,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 121,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 284,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 216,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 291,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 29,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 201,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 23,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 25,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 53,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 160,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 263,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 127,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 214,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 249,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 51,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 110,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 147,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "солнце"
+  },
+  {
+    "i": 83,
+    "text": "яблоко",
+    "confidence": 89,
+    "expected": "яблоко"
+  },
+  {
+    "i": 106,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 145,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 230,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 265,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 285,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 269,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "машина"
+  },
+  {
+    "i": 190,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 316,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 138,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 60,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 202,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 44,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 251,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 67,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 129,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "машина"
+  },
+  {
+    "i": 120,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 73,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 227,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "солнце"
+  },
+  {
+    "i": 39,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 85,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 16,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 37,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 314,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 42,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 15,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 218,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 68,
+    "text": "яблоко",
+    "confidence": 89,
+    "expected": "яблоко"
+  },
+  {
+    "i": 113,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "яблоко"
+  },
+  {
+    "i": 184,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 118,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 252,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 18,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 189,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 270,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 30,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 97,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "солнце"
+  },
+  {
+    "i": 174,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 273,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "яблоко"
+  },
+  {
+    "i": 91,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 142,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 50,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 268,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "яблоко"
+  },
+  {
+    "i": 24,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 48,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 213,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 238,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 124,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 180,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 199,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 236,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 116,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 17,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 170,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 136,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 303,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 178,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 275,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 235,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 13,
+    "text": "яблоко",
+    "confidence": 89,
+    "expected": "яблоко"
+  },
+  {
+    "i": 105,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 47,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "солнце"
+  },
+  {
+    "i": 128,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 86,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 159,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 94,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 84,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "машина"
+  },
+  {
+    "i": 233,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 131,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 264,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 243,
+    "text": "яблоко",
+    "confidence": 88,
+    "expected": "яблоко"
+  },
+  {
+    "i": 206,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 52,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 200,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 244,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 11,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 310,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 27,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 309,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 137,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 3,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 59,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  },
+  {
+    "i": 161,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 141,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 287,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 286,
+    "text": "дом",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 31,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 240,
+    "text": "дерево",
+    "confidence": 95,
+    "expected": "дерево"
+  },
+  {
+    "i": 162,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 133,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 122,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 72,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 289,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "машина"
+  },
+  {
+    "i": 143,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 221,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "дом"
+  },
+  {
+    "i": 294,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 112,
+    "text": "солнце",
+    "confidence": 96,
+    "expected": "солнце"
+  },
+  {
+    "i": 215,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 308,
+    "text": "яблоко",
+    "confidence": 92,
+    "expected": "яблоко"
+  },
+  {
+    "i": 153,
+    "text": "яблоко",
+    "confidence": 89,
+    "expected": "яблоко"
+  },
+  {
+    "i": 95,
+    "text": "дерево",
+    "confidence": 96,
+    "expected": "дерево"
+  },
+  {
+    "i": 149,
+    "text": "машина",
+    "confidence": 92,
+    "expected": "машина"
+  },
+  {
+    "i": 139,
+    "text": "машина",
+    "confidence": 93,
+    "expected": "машина"
+  }
+]

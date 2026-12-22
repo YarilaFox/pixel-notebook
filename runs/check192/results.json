@@ -1,0 +1,25 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "precision": "torch.bfloat16",
+  "torch": "2.11.0+cu128",
+  "params": 7561024,
+  "settings": {
+    "name": "check192",
+    "side": 192,
+    "batch": 4,
+    "steps": 12,
+    "draw_steps": 5,
+    "lr": 0.0004,
+    "benchmark": true
+  },
+  "words": [
+    "дерево",
+    "дом",
+    "солнце",
+    "яблоко",
+    "машина"
+  ],
+  "train_seconds": 1.82,
+  "peak_allocated_mib": 325,
+  "peak_reserved_mib": 352
+}

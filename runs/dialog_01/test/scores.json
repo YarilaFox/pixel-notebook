@@ -1,0 +1,426 @@
+{
+  "seed": 761,
+  "scenes": 80,
+  "test_offsets": [
+    -2,
+    2
+  ],
+  "sha256": "c58f956970694f4e8d00955d0a311bd4e1d245516d8082177911b11f333d7aa2",
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "variants": {
+    "original": {
+      "first": {
+        "total": 160,
+        "exact": 158,
+        "wrong_word": 2,
+        "unmatched": 0,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "total": 320,
+        "exact": 316,
+        "wrong_word": 4,
+        "unmatched": 0,
+        "exact_pct": 98.75
+      },
+      "questions": {
+        "что слева?": {
+          "total": 80,
+          "exact": 79,
+          "wrong_word": 1,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "а другой?": {
+          "total": 160,
+          "exact": 158,
+          "wrong_word": 2,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "что справа?": {
+          "total": 80,
+          "exact": 79,
+          "wrong_word": 1,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "повтори": {
+          "total": 160,
+          "exact": 158,
+          "wrong_word": 2,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        }
+      },
+      "two_turn": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "paired_first": {
+        "exact": 78,
+        "total": 80,
+        "exact_pct": 97.5
+      },
+      "paired_context": {
+        "exact": 156,
+        "total": 160,
+        "exact_pct": 97.5
+      },
+      "all_six": {
+        "exact": 78,
+        "total": 80,
+        "exact_pct": 97.5
+      },
+      "swapped_vs_original": {
+        "total": 320,
+        "exact": 0,
+        "wrong_word": 320,
+        "unmatched": 0,
+        "exact_pct": 0.0
+      },
+      "erased_vs_original": {
+        "total": 320,
+        "exact": 98,
+        "wrong_word": 100,
+        "unmatched": 122,
+        "exact_pct": 30.62
+      },
+      "second_if_first_correct": {
+        "exact": 314,
+        "total": 316,
+        "exact_pct": 99.37
+      },
+      "fixed_history_second": {
+        "total": 320,
+        "exact": 316,
+        "wrong_word": 4,
+        "unmatched": 0,
+        "exact_pct": 98.75
+      },
+      "prompts": [
+        "что слева?",
+        "что справа?",
+        "а другой?",
+        "повтори"
+      ],
+      "font": "LiberationSans-Bold.ttf",
+      "dx": 0
+    },
+    "regular": {
+      "first": {
+        "total": 160,
+        "exact": 158,
+        "wrong_word": 2,
+        "unmatched": 0,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "total": 320,
+        "exact": 279,
+        "wrong_word": 5,
+        "unmatched": 36,
+        "exact_pct": 87.19
+      },
+      "questions": {
+        "что слева?": {
+          "total": 80,
+          "exact": 79,
+          "wrong_word": 1,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "а другой?": {
+          "total": 160,
+          "exact": 158,
+          "wrong_word": 2,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "что справа?": {
+          "total": 80,
+          "exact": 79,
+          "wrong_word": 1,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "повтори": {
+          "total": 160,
+          "exact": 121,
+          "wrong_word": 3,
+          "unmatched": 36,
+          "exact_pct": 75.62
+        }
+      },
+      "two_turn": {
+        "exact": 277,
+        "total": 320,
+        "exact_pct": 86.56
+      },
+      "paired_first": {
+        "exact": 78,
+        "total": 80,
+        "exact_pct": 97.5
+      },
+      "paired_context": {
+        "exact": 119,
+        "total": 160,
+        "exact_pct": 74.38
+      },
+      "all_six": {
+        "exact": 41,
+        "total": 80,
+        "exact_pct": 51.25
+      },
+      "swapped_vs_original": {
+        "total": 320,
+        "exact": 2,
+        "wrong_word": 282,
+        "unmatched": 36,
+        "exact_pct": 0.62
+      },
+      "erased_vs_original": {
+        "total": 320,
+        "exact": 109,
+        "wrong_word": 111,
+        "unmatched": 100,
+        "exact_pct": 34.06
+      },
+      "second_if_first_correct": {
+        "exact": 277,
+        "total": 316,
+        "exact_pct": 87.66
+      },
+      "fixed_history_second": {
+        "total": 320,
+        "exact": 280,
+        "wrong_word": 5,
+        "unmatched": 35,
+        "exact_pct": 87.5
+      },
+      "prompts": [
+        "что слева?",
+        "что справа?",
+        "а другой?",
+        "повтори"
+      ],
+      "font": "LiberationSans-Regular.ttf",
+      "dx": 0
+    },
+    "paraphrase": {
+      "first": {
+        "total": 160,
+        "exact": 158,
+        "wrong_word": 2,
+        "unmatched": 0,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "total": 320,
+        "exact": 158,
+        "wrong_word": 162,
+        "unmatched": 0,
+        "exact_pct": 49.38
+      },
+      "questions": {
+        "слева что?": {
+          "total": 80,
+          "exact": 79,
+          "wrong_word": 1,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "а второй?": {
+          "total": 160,
+          "exact": 158,
+          "wrong_word": 2,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "справа что?": {
+          "total": 80,
+          "exact": 79,
+          "wrong_word": 1,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "ещё раз": {
+          "total": 160,
+          "exact": 0,
+          "wrong_word": 160,
+          "unmatched": 0,
+          "exact_pct": 0.0
+        }
+      },
+      "two_turn": {
+        "exact": 156,
+        "total": 320,
+        "exact_pct": 48.75
+      },
+      "paired_first": {
+        "exact": 78,
+        "total": 80,
+        "exact_pct": 97.5
+      },
+      "paired_context": {
+        "exact": 78,
+        "total": 160,
+        "exact_pct": 48.75
+      },
+      "all_six": {
+        "exact": 0,
+        "total": 80,
+        "exact_pct": 0.0
+      },
+      "swapped_vs_original": {
+        "total": 320,
+        "exact": 158,
+        "wrong_word": 162,
+        "unmatched": 0,
+        "exact_pct": 49.38
+      },
+      "erased_vs_original": {
+        "total": 320,
+        "exact": 157,
+        "wrong_word": 161,
+        "unmatched": 2,
+        "exact_pct": 49.06
+      },
+      "second_if_first_correct": {
+        "exact": 156,
+        "total": 316,
+        "exact_pct": 49.37
+      },
+      "fixed_history_second": {
+        "total": 320,
+        "exact": 158,
+        "wrong_word": 162,
+        "unmatched": 0,
+        "exact_pct": 49.38
+      },
+      "prompts": [
+        "слева что?",
+        "справа что?",
+        "а второй?",
+        "ещё раз"
+      ],
+      "font": "LiberationSans-Bold.ttf",
+      "dx": 0
+    },
+    "shift": {
+      "first": {
+        "total": 160,
+        "exact": 158,
+        "wrong_word": 1,
+        "unmatched": 1,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "total": 320,
+        "exact": 158,
+        "wrong_word": 162,
+        "unmatched": 0,
+        "exact_pct": 49.38
+      },
+      "questions": {
+        "что слева?": {
+          "total": 80,
+          "exact": 79,
+          "wrong_word": 0,
+          "unmatched": 1,
+          "exact_pct": 98.75
+        },
+        "а другой?": {
+          "total": 160,
+          "exact": 158,
+          "wrong_word": 2,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "что справа?": {
+          "total": 80,
+          "exact": 79,
+          "wrong_word": 1,
+          "unmatched": 0,
+          "exact_pct": 98.75
+        },
+        "повтори": {
+          "total": 160,
+          "exact": 0,
+          "wrong_word": 160,
+          "unmatched": 0,
+          "exact_pct": 0.0
+        }
+      },
+      "two_turn": {
+        "exact": 156,
+        "total": 320,
+        "exact_pct": 48.75
+      },
+      "paired_first": {
+        "exact": 78,
+        "total": 80,
+        "exact_pct": 97.5
+      },
+      "paired_context": {
+        "exact": 78,
+        "total": 160,
+        "exact_pct": 48.75
+      },
+      "all_six": {
+        "exact": 0,
+        "total": 80,
+        "exact_pct": 0.0
+      },
+      "swapped_vs_original": {
+        "total": 320,
+        "exact": 158,
+        "wrong_word": 162,
+        "unmatched": 0,
+        "exact_pct": 49.38
+      },
+      "erased_vs_original": {
+        "total": 320,
+        "exact": 156,
+        "wrong_word": 160,
+        "unmatched": 4,
+        "exact_pct": 48.75
+      },
+      "second_if_first_correct": {
+        "exact": 156,
+        "total": 316,
+        "exact_pct": 49.37
+      },
+      "fixed_history_second": {
+        "total": 320,
+        "exact": 158,
+        "wrong_word": 162,
+        "unmatched": 0,
+        "exact_pct": 49.38
+      },
+      "prompts": [
+        "что слева?",
+        "что справа?",
+        "а другой?",
+        "повтори"
+      ],
+      "font": "LiberationSans-Bold.ttf",
+      "dx": 6
+    }
+  },
+  "controls": {
+    "clean": [
+      "дерево",
+      "дом",
+      "солнце",
+      "яблоко",
+      "машина"
+    ],
+    "blank_and_noise": [
+      "ВЕ",
+      ""
+    ]
+  }
+}

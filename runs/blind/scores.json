@@ -1,0 +1,39 @@
+{
+  "model": "primer",
+  "scores": {
+    "0": {
+      "total": 320,
+      "exact": 286,
+      "wrong_word": 28,
+      "unmatched": 6,
+      "exact_pct": 89.38
+    },
+    "-12": {
+      "total": 320,
+      "exact": 149,
+      "wrong_word": 162,
+      "unmatched": 9,
+      "exact_pct": 46.56
+    },
+    "12": {
+      "total": 320,
+      "exact": 131,
+      "wrong_word": 166,
+      "unmatched": 23,
+      "exact_pct": 40.94
+    }
+  },
+  "controls": {
+    "clean": [
+      "дерево",
+      "дом",
+      "солнце",
+      "яблоко",
+      "машина"
+    ],
+    "blank_and_noise": [
+      "ВЕ",
+      ""
+    ]
+  }
+}

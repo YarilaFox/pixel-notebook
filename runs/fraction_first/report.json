@@ -1,0 +1,124 @@
+{
+  "train": 1694,
+  "test": 424,
+  "steps": 900,
+  "seeds": [
+    123,
+    456,
+    789
+  ],
+  "unseen_answers": [
+    66
+  ],
+  "runs": {
+    "text_direct": [
+      {
+        "answer": 62.5,
+        "pair": 43.4
+      },
+      {
+        "answer": 64.15,
+        "pair": 47.64
+      },
+      {
+        "answer": 68.4,
+        "pair": 49.53
+      }
+    ],
+    "text_step": [
+      {
+        "answer": 85.85,
+        "pair": 74.06,
+        "step": 92.22,
+        "both": 84.67,
+        "erased": 0.0,
+        "shuffled": 2.83
+      },
+      {
+        "answer": 86.08,
+        "pair": 76.89,
+        "step": 91.98,
+        "both": 84.91,
+        "erased": 0.24,
+        "shuffled": 3.54
+      },
+      {
+        "answer": 86.79,
+        "pair": 75.94,
+        "step": 92.69,
+        "both": 85.38,
+        "erased": 0.24,
+        "shuffled": 1.89
+      }
+    ],
+    "image_direct": [
+      {
+        "answer": 63.44,
+        "pair": 47.17
+      },
+      {
+        "answer": 65.57,
+        "pair": 48.58
+      },
+      {
+        "answer": 61.08,
+        "pair": 40.57
+      }
+    ],
+    "image_step": [
+      {
+        "answer": 87.74,
+        "pair": 78.3,
+        "step": 92.22,
+        "both": 86.79,
+        "erased": 0.0,
+        "shuffled": 2.36
+      },
+      {
+        "answer": 87.74,
+        "pair": 79.72,
+        "step": 93.4,
+        "both": 86.79,
+        "erased": 0.0,
+        "shuffled": 2.36
+      },
+      {
+        "answer": 85.61,
+        "pair": 75.0,
+        "step": 92.92,
+        "both": 84.91,
+        "erased": 0.0,
+        "shuffled": 3.54
+      }
+    ]
+  },
+  "seconds": 77.11,
+  "peak_mib": 33,
+  "parameters": 165908,
+  "mean": {
+    "text_direct": {
+      "answer": 65.02,
+      "pair": 46.86
+    },
+    "text_step": {
+      "answer": 86.24,
+      "pair": 75.63,
+      "step": 92.3,
+      "both": 84.99,
+      "erased": 0.16,
+      "shuffled": 2.75
+    },
+    "image_direct": {
+      "answer": 63.36,
+      "pair": 45.44
+    },
+    "image_step": {
+      "answer": 87.03,
+      "pair": 77.67,
+      "step": 92.85,
+      "both": 86.16,
+      "erased": 0.0,
+      "shuffled": 2.75
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "train": 31878,
+  "test": 8004,
+  "seeds": [
+    123,
+    456,
+    789
+  ],
+  "steps": 600,
+  "batch": 128,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "runs": {
+    "direct": [
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    ],
+    "hidden": [
+      {
+        "correct": 99.988,
+        "pair": 99.975,
+        "by_distance": [
+          99.963,
+          100.0,
+          100.0
+        ],
+        "pixels": 98.276,
+        "entire_line": 75.862,
+        "mae_cells": 0.017241379246115685
+      },
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "pixels": 97.793,
+        "entire_line": 74.138,
+        "mae_cells": 0.022068964317440987
+      },
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "pixels": 98.0,
+        "entire_line": 70.69,
+        "mae_cells": 0.019999999552965164
+      }
+    ],
+    "list": [
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "pixels": 98.759,
+        "entire_line": 77.586,
+        "mae_cells": 0.012413792312145233,
+        "foreign": 66.242,
+        "foreign_flip": 33.758,
+        "empty": 52.374,
+        "empty_flip": 47.626
+      },
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "pixels": 97.793,
+        "entire_line": 68.966,
+        "mae_cells": 0.022068964317440987,
+        "foreign": 68.091,
+        "foreign_flip": 31.909,
+        "empty": 50.175,
+        "empty_flip": 49.825
+      },
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "pixels": 98.345,
+        "entire_line": 74.138,
+        "mae_cells": 0.016551723703742027,
+        "foreign": 65.392,
+        "foreign_flip": 34.608,
+        "empty": 50.112,
+        "empty_flip": 49.888
+      }
+    ],
+    "drawing": [
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "pixels": 98.621,
+        "entire_line": 77.586,
+        "mae_cells": 0.013793102465569973,
+        "foreign": 59.883,
+        "foreign_flip": 40.117,
+        "empty": 84.645,
+        "empty_flip": 15.355
+      },
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "pixels": 98.483,
+        "entire_line": 79.31,
+        "mae_cells": 0.015172413550317287,
+        "foreign": 55.21,
+        "foreign_flip": 44.79,
+        "empty": 50.05,
+        "empty_flip": 49.95
+      },
+      {
+        "correct": 100.0,
+        "pair": 100.0,
+        "by_distance": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "pixels": 98.552,
+        "entire_line": 75.862,
+        "mae_cells": 0.01448275800794363,
+        "foreign": 55.147,
+        "foreign_flip": 44.853,
+        "empty": 50.0,
+        "empty_flip": 50.0
+      }
+    ]
+  },
+  "mean": {
+    "direct": {
+      "correct": 100.0,
+      "pair": 100.0,
+      "by_distance": [
+        100.0,
+        100.0,
+        100.0
+      ]
+    },
+    "hidden": {
+      "correct": 100.0,
+      "pair": 99.99,
+      "by_distance": [
+        99.99,
+        100.0,
+        100.0
+      ],
+      "pixels": 98.02,
+      "entire_line": 73.56,
+      "mae_cells": 0.02
+    },
+    "list": {
+      "correct": 100.0,
+      "pair": 100.0,
+      "by_distance": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "pixels": 98.3,
+      "entire_line": 73.56,
+      "mae_cells": 0.02,
+      "foreign": 66.58,
+      "foreign_flip": 33.43,
+      "empty": 50.89,
+      "empty_flip": 49.11
+    },
+    "drawing": {
+      "correct": 100.0,
+      "pair": 100.0,
+      "by_distance": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "pixels": 98.55,
+      "entire_line": 77.59,
+      "mae_cells": 0.01,
+      "foreign": 56.75,
+      "foreign_flip": 43.25,
+      "empty": 61.56,
+      "empty_flip": 38.44
+    }
+  },
+  "seconds": 69.85,
+  "peak_mib": 67,
+  "parameters": 12162
+}

@@ -1,0 +1,39 @@
+{
+  "model": "shifted_01",
+  "scores": {
+    "0": {
+      "total": 320,
+      "exact": 295,
+      "wrong_word": 25,
+      "unmatched": 0,
+      "exact_pct": 92.19
+    },
+    "-12": {
+      "total": 320,
+      "exact": 287,
+      "wrong_word": 31,
+      "unmatched": 2,
+      "exact_pct": 89.69
+    },
+    "12": {
+      "total": 320,
+      "exact": 288,
+      "wrong_word": 32,
+      "unmatched": 0,
+      "exact_pct": 90.0
+    }
+  },
+  "controls": {
+    "clean": [
+      "дерево",
+      "дом",
+      "солнце",
+      "яблоко",
+      "машина"
+    ],
+    "blank_and_noise": [
+      "ВЕ",
+      ""
+    ]
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "original": {
+    "original": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    },
+    "pixel": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    },
+    "text": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    }
+  },
+  "regular": {
+    "original": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 279,
+        "total": 320,
+        "exact_pct": 87.19
+      },
+      "both": {
+        "exact": 277,
+        "total": 320,
+        "exact_pct": 86.56
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 121,
+        "total": 160,
+        "exact_pct": 75.62
+      }
+    },
+    "pixel": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    },
+    "text": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    }
+  },
+  "paraphrase": {
+    "original": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 158,
+        "total": 320,
+        "exact_pct": 49.38
+      },
+      "both": {
+        "exact": 156,
+        "total": 320,
+        "exact_pct": 48.75
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 0,
+        "total": 160,
+        "exact_pct": 0.0
+      }
+    },
+    "pixel": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    },
+    "text": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    }
+  },
+  "shift": {
+    "original": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 158,
+        "total": 320,
+        "exact_pct": 49.38
+      },
+      "both": {
+        "exact": 156,
+        "total": 320,
+        "exact_pct": 48.75
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 0,
+        "total": 160,
+        "exact_pct": 0.0
+      }
+    },
+    "pixel": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    },
+    "text": {
+      "first": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "second": {
+        "exact": 316,
+        "total": 320,
+        "exact_pct": 98.75
+      },
+      "both": {
+        "exact": 314,
+        "total": 320,
+        "exact_pct": 98.12
+      },
+      "other": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      },
+      "repeat": {
+        "exact": 158,
+        "total": 160,
+        "exact_pct": 98.75
+      }
+    }
+  },
+  "composed": {
+    "original": {
+      "first": {
+        "exact": 171,
+        "total": 320,
+        "exact_pct": 53.44
+      },
+      "second": {
+        "exact": 308,
+        "total": 640,
+        "exact_pct": 48.12
+      },
+      "both": {
+        "exact": 171,
+        "total": 640,
+        "exact_pct": 26.72
+      },
+      "other": {
+        "exact": 226,
+        "total": 320,
+        "exact_pct": 70.62
+      },
+      "repeat": {
+        "exact": 82,
+        "total": 320,
+        "exact_pct": 25.62
+      }
+    },
+    "pixel": {
+      "first": {
+        "exact": 320,
+        "total": 320,
+        "exact_pct": 100.0
+      },
+      "second": {
+        "exact": 480,
+        "total": 640,
+        "exact_pct": 75.0
+      },
+      "both": {
+        "exact": 480,
+        "total": 640,
+        "exact_pct": 75.0
+      },
+      "other": {
+        "exact": 320,
+        "total": 320,
+        "exact_pct": 100.0
+      },
+      "repeat": {
+        "exact": 160,
+        "total": 320,
+        "exact_pct": 50.0
+      }
+    },
+    "text": {
+      "first": {
+        "exact": 320,
+        "total": 320,
+        "exact_pct": 100.0
+      },
+      "second": {
+        "exact": 560,
+        "total": 640,
+        "exact_pct": 87.5
+      },
+      "both": {
+        "exact": 560,
+        "total": 640,
+        "exact_pct": 87.5
+      },
+      "other": {
+        "exact": 320,
+        "total": 320,
+        "exact_pct": 100.0
+      },
+      "repeat": {
+        "exact": 240,
+        "total": 320,
+        "exact_pct": 75.0
+      }
+    }
+  },
+  "synonyms": {
+    "original": {
+      "first": {
+        "exact": 251,
+        "total": 320,
+        "exact_pct": 78.44
+      },
+      "second": {
+        "exact": 317,
+        "total": 640,
+        "exact_pct": 49.53
+      },
+      "both": {
+        "exact": 252,
+        "total": 640,
+        "exact_pct": 39.38
+      },
+      "other": {
+        "exact": 273,
+        "total": 320,
+        "exact_pct": 85.31
+      },
+      "repeat": {
+        "exact": 44,
+        "total": 320,
+        "exact_pct": 13.75
+      }
+    },
+    "pixel": {
+      "first": {
+        "exact": 279,
+        "total": 320,
+        "exact_pct": 87.19
+      },
+      "second": {
+        "exact": 320,
+        "total": 640,
+        "exact_pct": 50.0
+      },
+      "both": {
+        "exact": 279,
+        "total": 640,
+        "exact_pct": 43.59
+      },
+      "other": {
+        "exact": 280,
+        "total": 320,
+        "exact_pct": 87.5
+      },
+      "repeat": {
+        "exact": 40,
+        "total": 320,
+        "exact_pct": 12.5
+      }
+    },
+    "text": {
+      "first": {
+        "exact": 318,
+        "total": 320,
+        "exact_pct": 99.38
+      },
+      "second": {
+        "exact": 361,
+        "total": 640,
+        "exact_pct": 56.41
+      },
+      "both": {
+        "exact": 358,
+        "total": 640,
+        "exact_pct": 55.94
+      },
+      "other": {
+        "exact": 240,
+        "total": 320,
+        "exact_pct": 75.0
+      },
+      "repeat": {
+        "exact": 121,
+        "total": 320,
+        "exact_pct": 37.81
+      }
+    }
+  }
+}

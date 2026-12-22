@@ -1,0 +1,51 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "precision": "torch.bfloat16",
+  "torch": "2.11.0+cu128",
+  "params": 7429952,
+  "settings": {
+    "name": "primer",
+    "side": 64,
+    "batch": 32,
+    "steps": 1500,
+    "draw_steps": 5,
+    "lr": 0.0004,
+    "benchmark": false
+  },
+  "words": [
+    "дерево",
+    "дом",
+    "солнце",
+    "яблоко",
+    "машина"
+  ],
+  "before": {
+    "step": 0,
+    "nearest_correct": 64,
+    "heldout": 320,
+    "caption_mse": 0.88833,
+    "predictions": [
+      0,
+      0,
+      0,
+      320,
+      0
+    ]
+  },
+  "train_seconds": 72.75,
+  "after": {
+    "step": 1500,
+    "nearest_correct": 289,
+    "heldout": 320,
+    "caption_mse": 0.05468,
+    "predictions": [
+      60,
+      59,
+      69,
+      58,
+      74
+    ]
+  },
+  "peak_allocated_mib": 302,
+  "peak_reserved_mib": 332
+}

@@ -1,0 +1,89 @@
+{
+  "settings": {
+    "name": "shifted_01",
+    "source": "primer/xs.pt",
+    "seed": 43,
+    "side": 64,
+    "batch": 32,
+    "draw_steps": 5,
+    "steps": 2200,
+    "max_steps": 2200,
+    "max_seconds": 115,
+    "lr": 0.0002,
+    "train_per_class": 2048,
+    "dx": [
+      -12,
+      12
+    ],
+    "anchor_count": 8,
+    "ema_every": 4,
+    "ema": 0.95
+  },
+  "train_seconds": 96.77,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "precision": "torch.bfloat16",
+  "torch": "2.11.0+cu128",
+  "peak_allocated_mib": 368,
+  "log": [
+    {
+      "step": 1,
+      "seconds": 0.6,
+      "loss": 0.12782420217990875
+    },
+    {
+      "step": 200,
+      "seconds": 8.4,
+      "loss": 0.05227441340684891
+    },
+    {
+      "step": 400,
+      "seconds": 16.28,
+      "loss": 0.04439477622509003
+    },
+    {
+      "step": 600,
+      "seconds": 24.61,
+      "loss": 0.01317517552524805
+    },
+    {
+      "step": 800,
+      "seconds": 32.71,
+      "loss": 0.034857377409935
+    },
+    {
+      "step": 1000,
+      "seconds": 40.65,
+      "loss": 0.04731104150414467
+    },
+    {
+      "step": 1200,
+      "seconds": 49.68,
+      "loss": 0.009965147823095322
+    },
+    {
+      "step": 1400,
+      "seconds": 60.21,
+      "loss": 0.020811576396226883
+    },
+    {
+      "step": 1600,
+      "seconds": 70.88,
+      "loss": 0.026141978800296783
+    },
+    {
+      "step": 1800,
+      "seconds": 80.98,
+      "loss": 0.008003802970051765
+    },
+    {
+      "step": 2000,
+      "seconds": 88.84,
+      "loss": 0.008037898689508438
+    },
+    {
+      "step": 2200,
+      "seconds": 96.77,
+      "loss": 0.02801385335624218
+    }
+  ]
+}
